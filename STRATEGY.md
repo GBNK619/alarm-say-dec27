@@ -44,3 +44,5 @@ concrete detail, punchline last.
 node main.ts
 # writes /output/entry.txt (or $MAKEFUN_OUTPUT_DIR/entry.txt)
 ```
+
+Validated locally before submission.
